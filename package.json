@@ -49,6 +49,7 @@
     "expo-system-ui": "~6.0.7",
     "i18next": "^23.14.0",
     "intl-pluralrules": "^2.0.1",
+    "nativewind": "^4.2.1",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-i18next": "^15.0.1",
@@ -88,6 +89,7 @@
     "reactotron-react-js": "^3.3.11",
     "reactotron-react-native": "^5.0.5",
     "reactotron-react-native-mmkv": "^0.2.6",
+    "tailwindcss": "^3.4.19",
     "ts-jest": "^29.1.1",
     "tsx": "^4.20.3",
     "typescript": "~5.9.2"
