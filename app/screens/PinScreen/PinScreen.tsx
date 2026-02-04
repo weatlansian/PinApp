@@ -18,7 +18,7 @@ export default function PinScreen() {
   }
 
   return (
-    <View className="flex-1 bg-black justify-center items-center">
+    <View className="flex-1 bg-black justify-center items-center" testID="pin-dot">
       {/* iPad Container */}
       <View
         className="bg-gray-900 rounded-3xl p-10"
